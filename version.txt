@@ -1,0 +1,4 @@
+Version 1.0.0
+Initial release – Data Science sample projects
+Includes PDF overview and Python data analysis demo
+Date: November 2025
